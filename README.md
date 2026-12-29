@@ -6,38 +6,38 @@
 
 </div>
 
-```
-                                                 About me:...Data Analyst-AI-Augmented Supply Chain Analyst
-                                                 OS: ..................................... Windows, Linux
-                                                 Role: .........Data Analyst,Hardware-to-Software Engineer
-                 ::########::                    Domain: ................ Procurement & Supply Chain Tech
-               :##############:                  Kernel: ............... Full-Stack + RISC-V/FPGA Builder
-              ##################                 IDE: ........................................... VS Code
-             ###:   :####:   :###
-             ##    @  ##  @    ##                Data Analystics: ....Excel, SQL, PowerBI, Pandas, Tableau
-            :##   @@@@  @@@@   ##:               Languages.Hardware: ................ SystemVerilog, VHDL
-            :##   @@@ :: @@@   ##:               Languages.Computer: .......... HTML, CSS, JSON, Markdown
-             ###   ========   ###                Languages.Programming: .......... TypeScript, Python, C++
-             ######========######
-           :#########====#########:              Hobbies.Software: .......... AI Integration, Vibe Coding
-          ############::############             Hobbies.Hardware: ...... RISC-V CPUs, FPGA, Cryptography
-         #########:        :#########
-        :#######:            :#######:           - Projects ---------------------------------------------
-       %#######                #######%          GoalGrid: ..................... AI Football Intelligence
-      %%######                  ######%%         VoiceSync CRM: ...................... Voice-first AI CRM
-     %%%######                  ######%%%        Bootloader CPU: ............. RV32I SoC in SystemVerilog
-   :%%%%######                  :#####%%%%%      AXI4-Lite RegMap: ............ RTL Design & Verification
-    %%%%:#####                  #####:%%%%       Secure UART Crypto: ......... AES-128-GCM on FPGA (VHDL)
-     %%  #####                  #####  %%        ESTA Simulator: ............. Real Estate Investment Sim
-          #####                #####             DocuForge: ........................... Markdown Docs CLI
-           #####              #####
-            :#####:        :#####:               - Contact ----------------------------------------------
-           --===######::######===--              Email: ........................ frankoduro1912@gmail.com
-         ============####============            GitHub: .................................. Ofrank-design
-         -===========    -==========-            LinkedIn: ................................ ofrank-design
-                                                 X: .......................................... odee_frank
-                                                 Instagram: .............................. _anonymoustroy
-                                                 Portfolio: ..................... ofrank-design.github.io
+```                                       - About Me -------------------------------------------------------
+ .--------------------------------.    Role: ........... Data Analyst | AI-Augmented Supply Chain Analyst
+ |  DATA ANALYTICS        [_][x]  |    Also: .............................. Hardware-to-Software Engineer
+ |--------------------------------|    Domain: .......................... Procurement & Supply Chain Tech
+ |  SALES TREND              o    |    Kernel: ......................... Full-Stack + RISC-V/FPGA Builder
+ |                          /     |    OS: ............................................... Windows, Linux
+ |                   o     /  ##  |    IDE: ..................................................... VS Code
+ |                  / \   /   ##  |
+ |            o    /   \ /    ##  |    - Skills ---------------------------------------------------------
+ |           / \  /     o  ## ##  |    Data.Analytics: ............ Excel, SQL, Power BI, Pandas, Tableau
+ |     o    /   \/      ## ## ##  |    Languages.Programming: ................... TypeScript, Python, C++
+ |    / \  /    o ##    ## ## ##  |    Languages.Hardware: .......................... SystemVerilog, VHDL
+ |   /   \/    ## ##    ## ## ##  |    Languages.Markup: ...................... HTML, CSS, JSON, Markdown
+ |  o       ## ## ## ## ## ## ##  |    Hobbies.Software: .................... AI Integration, Vibe Coding
+ |       ## ## ## ## ## ## ## ##  |    Hobbies.Hardware: ................ RISC-V CPUs, FPGA, Cryptography
+ |  -+---+--+--+--+--+--+--+--+-  |
+ |       J  F  M  A  M  J  J  A   |    - Projects -------------------------------------------------------
+ |--------------------------------|    GoalGrid: ............................... AI Football Intelligence
+ |     _.-""-._      .--------.   |    VoiceSync CRM: ................................ Voice-first AI CRM
+ |   .'    |   '.   (__________)  |    Bootloader CPU: ....................... RV32I SoC in SystemVerilog
+ |  /      |     \  |          |  |    AXI4-Lite RegMap: ...................... RTL Design & Verification
+ | |       o------| |---SQL----|  |    Secure UART Crypto: ................... AES-128-GCM on FPGA (VHDL)
+ |  \       \    /  |          |  |    ESTA Simulator: ....................... Real Estate Investment Sim
+ |   '.      \ .'   |----------|  |    DocuForge: ..................................... Markdown Docs CLI
+ |     '-.__.-\'     '________'   |
+ |--------------------------------|    - Contact --------------------------------------------------------
+ |  > SELECT insight FROM data;   |    Email: .................................. frankoduro1912@gmail.com
+ |  > df.groupby("supplier")      |    GitHub: ............................................ Ofrank-design
+ |  > status: ########--  80%     |    LinkedIn: .......................................... ofrank-design
+ '--------------------------------'    X: .................................................... odee_frank
+                                       Instagram: ........................................ _anonymoustroy
+                                       Portfolio: ............................... ofrank-design.github.io
 ```
 
 <div align="center">
