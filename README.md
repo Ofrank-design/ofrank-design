@@ -7,17 +7,17 @@
 </div>
 
 ```
-                                                 Ofrank-design --------------------------------------------
+                                                 Procurement Specialist-Data Analyst-AI-Augmented Supply Chain Analyst
                                                  OS: ..................................... Windows, Linux
-                                                 Role: .................... Hardware-to-Software Engineer
+                                                 Role: .........Data Analyst,Hardware-to-Software Engineer
                  ::########::                    Domain: ................ Procurement & Supply Chain Tech
                :##############:                  Kernel: ............... Full-Stack + RISC-V/FPGA Builder
               ##################                 IDE: ........................................... VS Code
              ###:   :####:   :###
-             ##    @  ##  @    ##                Languages.Programming: ......... TypeScript, Python, C++
+             ##    @  ##  @    ##                Data Analystics: ....Excel, SQL, PowerBI, Pandas, Tableau
             :##   @@@@  @@@@   ##:               Languages.Hardware: ................ SystemVerilog, VHDL
             :##   @@@ :: @@@   ##:               Languages.Computer: .......... HTML, CSS, JSON, Markdown
-             ###   ========   ###                Languages.Real: ................................ English
+             ###   ========   ###                Languages.Programming: .......... TypeScript, Python, C++
              ######========######
            :#########====#########:              Hobbies.Software: .......... AI Integration, Vibe Coding
           ############::############             Hobbies.Hardware: ...... RISC-V CPUs, FPGA, Cryptography
@@ -48,9 +48,7 @@
 [![Bootloader CPU](https://img.shields.io/badge/Bootloader_CPU-Source-00629B?style=flat-square)](https://github.com/Ofrank-design/bootloader-cpu)
 [![AXI4-Lite](https://img.shields.io/badge/AXI4--Lite_RegMap-Source-007ACC?style=flat-square)](https://github.com/Ofrank-design/axi4l-regmap)
 
-<img src="https://skillicons.dev/icons?i=ts,python,cpp,nextjs,nodejs,linux,git,github" alt="Tech stack"/>
-
-<br/>
+<img src="https://skills.syvixor.com/api/icons?i=ts,python,cpp,nextjs,nodejs,linux,git,github,excel,tableau,pandas,powerbi" alt="Tech stack"/>   
 
 <a href="https://www.buymeacoffee.com/ofrankdesign"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="60"/></a>
 
