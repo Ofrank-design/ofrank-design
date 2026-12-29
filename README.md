@@ -7,7 +7,7 @@
 </div>
 
 ```
-                                                 Procurement Specialist-Data Analyst-AI-Augmented Supply Chain Analyst
+                                                 About me:...Data Analyst-AI-Augmented Supply Chain Analyst
                                                  OS: ..................................... Windows, Linux
                                                  Role: .........Data Analyst,Hardware-to-Software Engineer
                  ::########::                    Domain: ................ Procurement & Supply Chain Tech
